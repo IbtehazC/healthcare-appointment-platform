@@ -1,4 +1,4 @@
-import { Doctor, Appointment, Medication } from '../types';
+import { Doctor, Appointment, Medication } from '../types/index';
 
 export const mockDoctors: Doctor[] = [
   {
