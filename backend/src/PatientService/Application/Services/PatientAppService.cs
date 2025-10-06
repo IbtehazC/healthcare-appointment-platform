@@ -40,7 +40,7 @@ public class PatientAppService
             Id = Guid.NewGuid(),
             FirstName = dto.FirstName,
             LastName = dto.LastName,
-            DateOfBirth = dto.DateOfBirth,
+            DateOfBirth = DateTime.SpecifyKind(dto.DateOfBirth, DateTimeKind.Utc),
             Email = dto.Email,
             Phone = dto.Phone,
             Address = dto.Address,
@@ -61,7 +61,7 @@ public class PatientAppService
 
         if (dto.FirstName != null) patient.FirstName = dto.FirstName;
         if (dto.LastName != null) patient.LastName = dto.LastName;
-        if (dto.DateOfBirth.HasValue) patient.DateOfBirth = dto.DateOfBirth.Value;
+        if (dto.DateOfBirth.HasValue) patient.DateOfBirth = DateTime.SpecifyKind(dto.DateOfBirth.Value, DateTimeKind.Utc);
         if (dto.Phone != null) patient.Phone = dto.Phone;
         if (dto.Address != null) patient.Address = dto.Address;
         if (dto.EmergencyContact != null) patient.EmergencyContact = dto.EmergencyContact;
