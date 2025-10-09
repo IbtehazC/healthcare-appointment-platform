@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "k42IJLQgdh4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\DoctorService\\Application\\DoctorService.Application\\DoctorService.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ibteh\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\9.0.10\\microsoft.extensions.caching.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\ibteh\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.10\\microsoft.extensions.primitives.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
