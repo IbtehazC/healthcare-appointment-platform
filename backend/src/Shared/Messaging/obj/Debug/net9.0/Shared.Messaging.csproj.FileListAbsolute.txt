@@ -1,0 +1,12 @@
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\Shared.Messaging.csproj.AssemblyReference.cache
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\Shared.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\Shared.Messaging.AssemblyInfoInputs.cache
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\Shared.Messaging.AssemblyInfo.cs
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\Shared.Messaging.csproj.CoreCompileInputs.cache
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\bin\Debug\net9.0\Shared.Messaging.deps.json
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\bin\Debug\net9.0\Shared.Messaging.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\bin\Debug\net9.0\Shared.Messaging.pdb
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\Shared.Messaging.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\refint\Shared.Messaging.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\Shared.Messaging.pdb
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Messaging\obj\Debug\net9.0\ref\Shared.Messaging.dll

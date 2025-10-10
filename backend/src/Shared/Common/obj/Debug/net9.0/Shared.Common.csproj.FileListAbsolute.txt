@@ -1,0 +1,11 @@
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\bin\Debug\net9.0\Shared.Common.deps.json
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\bin\Debug\net9.0\Shared.Common.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\bin\Debug\net9.0\Shared.Common.pdb
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\obj\Debug\net9.0\Shared.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\obj\Debug\net9.0\Shared.Common.AssemblyInfoInputs.cache
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\obj\Debug\net9.0\Shared.Common.AssemblyInfo.cs
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\obj\Debug\net9.0\Shared.Common.csproj.CoreCompileInputs.cache
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\obj\Debug\net9.0\Shared.Common.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\obj\Debug\net9.0\refint\Shared.Common.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\obj\Debug\net9.0\Shared.Common.pdb
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\Shared\Common\obj\Debug\net9.0\ref\Shared.Common.dll
