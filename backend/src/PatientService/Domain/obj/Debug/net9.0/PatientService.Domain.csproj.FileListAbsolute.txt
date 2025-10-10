@@ -1,0 +1,15 @@
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\bin\Debug\net9.0\PatientService.Domain.deps.json
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\bin\Debug\net9.0\PatientService.Domain.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\bin\Debug\net9.0\PatientService.Domain.pdb
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\bin\Debug\net9.0\Shared.Common.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\bin\Debug\net9.0\Shared.Common.pdb
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\PatientService.Domain.csproj.AssemblyReference.cache
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\PatientService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\PatientService.Domain.AssemblyInfoInputs.cache
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\PatientService.Domain.AssemblyInfo.cs
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\PatientService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\PatientS.9FDFB402.Up2Date
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\PatientService.Domain.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\refint\PatientService.Domain.dll
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\PatientService.Domain.pdb
+C:\Users\ibteh\OneDrive\Documents\Repositories\MedicalProject\healthcare-appointment-platform\backend\src\PatientService\Domain\obj\Debug\net9.0\ref\PatientService.Domain.dll

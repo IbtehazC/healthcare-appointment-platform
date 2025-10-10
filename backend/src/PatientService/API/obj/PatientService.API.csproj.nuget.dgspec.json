@@ -1,0 +1,439 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\API\\PatientService.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\API\\PatientService.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\API\\PatientService.API.csproj",
+        "projectName": "PatientService.API",
+        "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\API\\PatientService.API.csproj",
+        "packagesPath": "C:\\Users\\ibteh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ibteh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Application\\PatientService.Application.csproj": {
+                "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Application\\PatientService.Application.csproj"
+              },
+              "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Infrastructure\\PatientService.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Infrastructure\\PatientService.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Application\\PatientService.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Application\\PatientService.Application.csproj",
+        "projectName": "PatientService.Application",
+        "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Application\\PatientService.Application.csproj",
+        "packagesPath": "C:\\Users\\ibteh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ibteh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Domain\\PatientService.Domain.csproj": {
+                "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Domain\\PatientService.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Domain\\PatientService.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Domain\\PatientService.Domain.csproj",
+        "projectName": "PatientService.Domain",
+        "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Domain\\PatientService.Domain.csproj",
+        "packagesPath": "C:\\Users\\ibteh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ibteh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Common\\Shared.Common.csproj": {
+                "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Common\\Shared.Common.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Infrastructure\\PatientService.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Infrastructure\\PatientService.Infrastructure.csproj",
+        "projectName": "PatientService.Infrastructure",
+        "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Infrastructure\\PatientService.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\ibteh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ibteh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Application\\PatientService.Application.csproj": {
+                "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\PatientService\\Application\\PatientService.Application.csproj"
+              },
+              "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Messaging\\Shared.Messaging.csproj": {
+                "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Messaging\\Shared.Messaging.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Common\\Shared.Common.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Common\\Shared.Common.csproj",
+        "projectName": "Shared.Common",
+        "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Common\\Shared.Common.csproj",
+        "packagesPath": "C:\\Users\\ibteh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Common\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ibteh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Messaging\\Shared.Messaging.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Messaging\\Shared.Messaging.csproj",
+        "projectName": "Shared.Messaging",
+        "projectPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Messaging\\Shared.Messaging.csproj",
+        "packagesPath": "C:\\Users\\ibteh\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ibteh\\OneDrive\\Documents\\Repositories\\MedicalProject\\healthcare-appointment-platform\\backend\\src\\Shared\\Messaging\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ibteh\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
+            },
+            "RabbitMQ.Client": {
+              "target": "Package",
+              "version": "[7.1.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
